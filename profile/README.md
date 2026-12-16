@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.voxberg.com/en"><img src="https://www.voxberg.com/email/voxberg-logo-purple.png" width="250" alt="Voxberg"></a>
+  <a href="https://www.voxberg.com/en"><img src="https://raw.githubusercontent.com/voxberg/.github/main/profile/voxberg.png" width="250" alt="Voxberg"></a>
 </p>
 
 <p align="center">
